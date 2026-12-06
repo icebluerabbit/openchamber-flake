@@ -6,13 +6,13 @@
 
 let
   pname = "openchamber";
-  version = "1.23.1";
+  version = "2.9.0";
 
   src = fetchFromGitHub {
     owner = "openchamber";
     repo = "openchamber";
     rev = "v${version}";
-    hash = "sha256-GcyIybBNfaBRUgbUrIlOJFnPOBvlCNCFIWUGFEkHIM8=";
+    hash = "sha256-YohBf0FB6Rk+TbaMlS/MEYiTaZ8T65OHzB+pW/sRSVY=";
   };
 in
 buildNpmPackage {
